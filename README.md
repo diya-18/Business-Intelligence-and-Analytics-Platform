@@ -48,33 +48,7 @@ The dataset contains information on:
 
 ---
 
-## Project Structure
 
-```
-End-to-End-Data-Analytics
-│
-├── data
-│   ├── csv
-│   └── geolocation_sql
-│
-├── sql
-│   ├── Tables.sql
-│   ├── CopyCSV.sql
-│   ├── ForeignKey.sql
-│   ├── DateDim.sql
-│   ├── BIViews.sql
-│   └── Index.sql
-│
-├── powerbi
-│   ├── ecom.pbix
-│   └── DAXMeasures.dax
-│
-├── docs
-│
-└── README.md
-```
-
----
 
 ## Workflow
 
