@@ -183,7 +183,7 @@ The dashboard provides business insights including:
 
 ---
 
-## Skills Demonstrated
+## Project Highlights
 
 - SQL
 - Relational Database Design
@@ -245,5 +245,3 @@ Index.sql
 ## Author
 
 **Diya Sharma**
-
-GitHub: https://github.com/diya-18
